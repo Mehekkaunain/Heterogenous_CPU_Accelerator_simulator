@@ -1,0 +1,15 @@
+{
+  "description": "Realistic mixed heterogeneous workload spanning AI inference, signal processing, I/O parsing, and control logic",
+  "tasks": [
+    {"task_id": "T1", "name": "Image_Decode_Preproc", "operations_gflop": 0.4, "data_in_mb": 35.0, "data_out_mb": 35.0, "parallel_fraction": 0.45, "arrival_ms": 0.0},
+    {"task_id": "T2", "name": "CNN_Feature_Extract", "operations_gflop": 3.5, "data_in_mb": 12.0, "data_out_mb": 4.0, "parallel_fraction": 0.96, "arrival_ms": 0.0},
+    {"task_id": "T3", "name": "Metadata_XML_Parse", "operations_gflop": 0.25, "data_in_mb": 8.0, "data_out_mb": 2.0, "parallel_fraction": 0.15, "arrival_ms": 0.5},
+    {"task_id": "T4", "name": "Transformer_Encoder", "operations_gflop": 5.0, "data_in_mb": 10.0, "data_out_mb": 10.0, "parallel_fraction": 0.98, "arrival_ms": 1.0},
+    {"task_id": "T5", "name": "Hash_Join_Query", "operations_gflop": 0.3, "data_in_mb": 65.0, "data_out_mb": 40.0, "parallel_fraction": 0.55, "arrival_ms": 1.5},
+    {"task_id": "T6", "name": "Kalman_State_Update", "operations_gflop": 0.18, "data_in_mb": 1.5, "data_out_mb": 1.5, "parallel_fraction": 0.25, "arrival_ms": 2.0},
+    {"task_id": "T7", "name": "Optical_Flow_Dense", "operations_gflop": 2.8, "data_in_mb": 15.0, "data_out_mb": 15.0, "parallel_fraction": 0.93, "arrival_ms": 2.5},
+    {"task_id": "T8", "name": "Physics_NBody_Step", "operations_gflop": 4.2, "data_in_mb": 4.0, "data_out_mb": 4.0, "parallel_fraction": 0.99, "arrival_ms": 3.0},
+    {"task_id": "T9", "name": "AES_Log_Decrypt", "operations_gflop": 0.35, "data_in_mb": 45.0, "data_out_mb": 45.0, "parallel_fraction": 0.60, "arrival_ms": 3.5},
+    {"task_id": "T10", "name": "Decision_Tree_Batch", "operations_gflop": 0.9, "data_in_mb": 18.0, "data_out_mb": 2.0, "parallel_fraction": 0.70, "arrival_ms": 4.0}
+  ]
+}

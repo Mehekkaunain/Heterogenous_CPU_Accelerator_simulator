@@ -1,0 +1,10 @@
+{
+  "description": "Edge-case workload: zero data, huge data, zero operations, strictly sequential, and pure parallel",
+  "tasks": [
+    {"task_id": "E1", "name": "Zero_Data_Compute", "operations_gflop": 1.0, "data_in_mb": 0.0, "data_out_mb": 0.0, "parallel_fraction": 1.0, "arrival_ms": 0.0},
+    {"task_id": "E2", "name": "Huge_Data_Tiny_Ops", "operations_gflop": 0.1, "data_in_mb": 500.0, "data_out_mb": 500.0, "parallel_fraction": 1.0, "arrival_ms": 0.0},
+    {"task_id": "E3", "name": "Zero_Ops_Noop", "operations_gflop": 0.0, "data_in_mb": 0.0, "data_out_mb": 0.0, "parallel_fraction": 1.0, "arrival_ms": 0.0},
+    {"task_id": "E4", "name": "Strictly_Sequential", "operations_gflop": 1.0, "data_in_mb": 5.0, "data_out_mb": 5.0, "parallel_fraction": 0.0, "arrival_ms": 0.0},
+    {"task_id": "E5", "name": "Input_Only_Zero_Out", "operations_gflop": 2.0, "data_in_mb": 10.0, "data_out_mb": 0.0, "parallel_fraction": 0.95, "arrival_ms": 0.0}
+  ]
+}

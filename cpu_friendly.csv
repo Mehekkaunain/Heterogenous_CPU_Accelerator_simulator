@@ -1,0 +1,7 @@
+task_id,name,operations_gflop,data_in_mb,data_out_mb,parallel_fraction,arrival_ms
+T1,JSON_Parsing,0.15,25.0,10.0,0.15,0.0
+T2,Regex_Filter,0.20,40.0,30.0,0.25,0.0
+T3,Tree_Traversal,0.30,15.0,5.0,0.20,0.0
+T4,DB_Index_Lookup,0.10,60.0,20.0,0.30,0.0
+T5,Compression_Stream,0.25,80.0,45.0,0.40,0.0
+T6,Branch_Control,0.18,12.0,12.0,0.10,0.0

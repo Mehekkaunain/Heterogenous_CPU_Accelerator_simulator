@@ -1,0 +1,5 @@
+task_id,name,operations_gflop,data_in_mb,data_out_mb,parallel_fraction,arrival_ms
+T1,Dense_MatMul,0.5,5.0,5.0,1.0,0.0
+T2,Data_Heavy_Scan,0.25,50.0,50.0,1.0,0.0
+T3,Sequential_Parser,0.2,2.0,2.0,0.1,0.0
+T4,Conv2D_Layer,0.8,10.0,5.0,0.95,0.0
